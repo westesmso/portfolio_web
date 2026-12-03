@@ -118,12 +118,12 @@
     "technologies": ["Kotlin", "SpringBoot", "PostgreSQL", "KMP"],
     "repoUrl": "https://github.com/orgs/sistema-psicologo-dsm-6/repositories",
     "screenshots": [
+      "/images/projects/psiclin/login.png",
       "/images/projects/psiclin/agenda.png",
       "/images/projects/psiclin/confirmacao.png",
       "/images/projects/psiclin/dashboard.png",
       "/images/projects/psiclin/data.png",
       "/images/projects/psiclin/horario.png",
-      "/images/projects/psiclin/login.png",
       "/images/projects/psiclin/pacientes.png",
       "/images/projects/psiclin/psicologo.png",
       "/images/projects/psiclin/sala.png",
