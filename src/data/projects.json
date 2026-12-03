@@ -107,5 +107,27 @@
       "/images/projects/kindlern/take3.png",
       "/images/projects/kindlern/take4.png"
     ]
+  },
+  {
+    "id": 8,
+    "name": "PsiClin",
+    "category": "faculdade",
+    "semester": "5º semestre",
+    "description": "Sistema para gerenciar um consultório psicológico, incluindo agendamento de consultas, cadastro de pacientes e controle de finanças.",
+    "partner": "Fatec Itaquera; Professor Orientador",
+    "technologies": ["Kotlin", "SpringBoot", "PostgreSQL", "KMP"],
+    "repoUrl": "https://github.com/orgs/sistema-psicologo-dsm-6/repositories",
+    "screenshots": [
+      "/images/projects/psiclin/agenda.png",
+      "/images/projects/psiclin/confirmacao.png",
+      "/images/projects/psiclin/dashboard.png",
+      "/images/projects/psiclin/data.png",
+      "/images/projects/psiclin/horario.png",
+      "/images/projects/psiclin/login.png",
+      "/images/projects/psiclin/pacientes.png",
+      "/images/projects/psiclin/psicologo.png",
+      "/images/projects/psiclin/sala.png",
+      "/images/projects/psiclin/tipo.png"
+    ]
   }
 ]
